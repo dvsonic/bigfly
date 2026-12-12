@@ -4,27 +4,18 @@
     "$className": "DataModel",
     "ReplicatedStorage": {
       "$className": "ReplicatedStorage",
-      "Shared": {
-        "$path": "src/shared"
-      },
-      "Packages": {
-        "$path": "Packages"
-      }
+      "BigFly": { "$path": "src/replicated/BigFly" },
+      "TaibaiAnimations": { "$path": "src/replicated/TaibaiAnimations" },
+      "Packages": { "$path": "Packages" }
     },
-    "ServerScriptService": {
-      "$className": "ServerScriptService",
-      "Server": {
-        "$path": "src/server"
-      }
+    "ServerScriptService": { "$path": "src/server" },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "TaibaiSwordFactory": { "$path": "src/serverstorage/TaibaiSwordFactory.luau" }
     },
     "StarterPlayer": {
       "$className": "StarterPlayer",
-      "StarterPlayerScripts": {
-        "$className": "StarterPlayerScripts",
-        "Client": {
-          "$path": "src/client"
-        }
-      }
+      "StarterPlayerScripts": { "$path": "src/client" }
     }
   }
 }

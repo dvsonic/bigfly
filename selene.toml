@@ -1,1 +1,7 @@
 std = "roblox"
+
+[lints]
+# 以下规则来自对 Studio 原始代码的检查，保持原文不改，不在 CI 中阻断
+if_same_then_else = "allow"
+unused_variable = "allow"
+roblox_manual_fromscale_or_fromoffset = "allow"
