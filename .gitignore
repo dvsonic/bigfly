@@ -32,3 +32,7 @@ sourcemap.json
 .rbxcloud_api_key.secret
 *.secret
 
+
+# Studio/Rojo lock and place files
+*.lock
+*.rbxl.lock

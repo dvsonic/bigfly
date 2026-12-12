@@ -1,11 +1,13 @@
 name: Deploy
 
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   deploy:
+    # 暂时禁用：当前仓库只包含脚本，缺少工作区、动画数据和 StarterPack，
+    # 直接发布会覆盖线上 大型飞虫。创建 Dev 体验并替换 secrets 之后再启用。
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
