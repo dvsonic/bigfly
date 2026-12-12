@@ -14,9 +14,6 @@ jobs:
       - name: Install Aftman
         uses: ok-nick/setup-aftman@v0
 
-      - name: Ensure Packages folder exists
-        run: mkdir -p Packages
-
       - name: StyLua
         run: stylua --check src
 

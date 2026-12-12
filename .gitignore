@@ -36,3 +36,6 @@ sourcemap.json
 # Studio/Rojo lock and place files
 *.lock
 *.rbxl.lock
+
+# 本地资料目录，永远不提交
+/Native/

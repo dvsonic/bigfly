@@ -11,8 +11,7 @@
       "TaibaiAnimations": {
         "$path": "src/replicated/TaibaiAnimations",
         "$ignoreUnknownInstances": true
-      },
-      "Packages": { "$path": "Packages" }
+      }
     },
     "ServerScriptService": {
       "$path": "src/server",
