@@ -25,8 +25,8 @@ foreach ($name in $required) {
 
 & "$PSScriptRoot\build.ps1"
 rbxcloud experience publish `
-	-a $env:RBXCLOUD_API_KEY `
-	-u $env:UNIVERSE_ID `
-	-p $env:PLACE_ID `
-	-t published `
-	-f build/place.rbxl
+	--api-key $env:RBXCLOUD_API_KEY `
+	--universe-id $env:UNIVERSE_ID `
+	--place-id $env:PLACE_ID `
+	--version-type published `
+	--filename build/place.rbxl

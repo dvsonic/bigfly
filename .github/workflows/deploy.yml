@@ -32,8 +32,8 @@ jobs:
             exit 1
           fi
           rbxcloud experience publish \
-            -a "$RBXCLOUD_API_KEY" \
-            -u "$UNIVERSE_ID" \
-            -p "$PLACE_ID" \
-            -t published \
-            -f build/place.rbxl
+            --api-key "$RBXCLOUD_API_KEY" \
+            --universe-id "$UNIVERSE_ID" \
+            --place-id "$PLACE_ID" \
+            --version-type published \
+            --filename build/place.rbxl
