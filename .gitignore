@@ -1,0 +1,34 @@
+# Secrets
+.key
+key.txt
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+build/
+*.rbxl
+*.rbxlx
+!default.project.json
+
+# Tooling
+Packages/
+ServerPackages/
+.wally-version
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Roblox Studio local
+sourcemap.json
+*.rbxmx
+*.rbxm
+!*.project.json
+
+.rbxcloud_api_key.secret
+*.secret
+

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Aftman
+        uses: ok-nick/setup-aftman@v0.4.2
+
+      - name: Install Wally packages
+        run: |
+          if [ -f wally.toml ]; then
+            wally install || true
+          fi
+          mkdir -p Packages
+
+      - name: StyLua
+        run: stylua --check src
+
+      - name: Selene
+        run: selene src
+
+      - name: Rojo build
+        run: |
+          mkdir -p build
+          rojo build default.project.json -o build/place.rbxl
