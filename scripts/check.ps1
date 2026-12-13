@@ -1,5 +1,6 @@
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
+. "$PSScriptRoot\_tools.ps1"
 
 stylua --check src
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

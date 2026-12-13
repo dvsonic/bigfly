@@ -11,6 +11,10 @@
       "TaibaiAnimations": {
         "$path": "src/replicated/TaibaiAnimations",
         "$ignoreUnknownInstances": true
+      },
+      "Combat3C": {
+        "$path": "src/replicated/Combat3C",
+        "$ignoreUnknownInstances": true
       }
     },
     "ServerScriptService": {

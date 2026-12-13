@@ -91,7 +91,7 @@ RunService.PreSimulation:Connect(function(dt)
 			continue
 		end
 		animateEnabled(entry, false)
-		if character:GetAttribute("TaibaiFlyOverride") then
+		if character:GetAttribute("TaibaiFlyOverride") or character:GetAttribute("TaibaiActionOverride") then
 			entry.state = ""
 			continue
 		end
